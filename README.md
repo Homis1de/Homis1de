@@ -1,102 +1,50 @@
-<!-- HOMIS1DE / PERSONAL SYSTEMS DIVISION -->
-<p align="center">
-  <img src="marathon-assets/identity.gif" width="100%" alt="HOMIS1DE — I make things I find cool. Game development, web development and developer tools." />
-</p>
+<!-- HOMIS1DE / MARATHON-INSPIRED PROFILE V2 -->
+<p align="center"><img src="./marathon-vfx/identity.gif" width="100%" alt="HOMIS1DE — software, interfaces, experiments" /></p>
 
 <p align="center">
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Homis1de&amp;label=SIGNAL%20HITS&amp;color=3155EF&amp;style=flat-square" />
-  <img alt="Status: experimenting" src="https://img.shields.io/badge/STATUS-EXPERIMENTING-D6FA39?style=flat-square&amp;labelColor=141713" />
-  <a href="https://github.com/Homis1de?tab=repositories"><img alt="Repository archive" src="https://img.shields.io/badge/ARCHIVE-ACCESS-3155EF?style=flat-square&amp;labelColor=141713" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Homis1de&amp;label=SIGNAL%20HITS&amp;color=3359ff&amp;style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/badge/STATUS-EXPERIMENTING-D6FF36?style=flat-square&amp;labelColor=101411" alt="Status: experimenting" />
+  <a href="https://github.com/Homis1de?tab=repositories"><img src="https://img.shields.io/badge/ARCHIVE-ACCESS-3359FF?style=flat-square&amp;labelColor=101411" alt="Repository archive" /></a>
 </p>
 
-## 01 / Operator ID
+### `01 / OPERATOR ID`
 
-<img src="marathon-assets/01.png" width="100%" alt="01 / Operator ID" />
+**I make things I find cool.** B.Tech CSE student exploring game development, web apps, developer tools and experimental interfaces. Sometimes useful. Sometimes just for fun.
 
-```text
-DESIGNATION     HOMIS1DE
-CLASSIFICATION  B.TECH / COMPUTER SCIENCE & ENGINEERING
-INTERESTS       GAME DEV / WEB DEV / DEVELOPER TOOLS
-WORKFLOW        IMAGINE > BUILD > BREAK > IMPROVE
-```
+`IMAGINE > BUILD > BREAK > IMPROVE`
 
-I make things I find cool. Sometimes useful, sometimes just for fun. I'm interested in building software, experimenting with interactive interfaces, and turning unusual ideas into working projects.
+<p align="center"><img src="./marathon-vfx/toolchain.gif" width="100%" alt="Toolchain — JavaScript, React, Vite, Next.js, Node.js, Express, MongoDB, Python, Git, GitHub and VS Code" /></p>
 
-## 02 / Toolchain
+### `03 / ACTIVE SYSTEMS`
 
-<img src="marathon-assets/02.png" width="100%" alt="02 / Toolchain" />
+<a href="https://github.com/Homis1de/Cinder"><img src="./marathon-vfx/cinder.gif" width="100%" alt="Cinder — open repository" /></a>
 
-| SYSTEM | TOOLSET |
-| :--- | :--- |
-| `A01 / FRONTEND` | JavaScript · React · Vite · Next.js |
-| `A02 / BACKEND` | Node.js · Express · MongoDB |
-| `A03 / UTILITIES` | Python · Git · GitHub · VS Code |
+Windows companion for the CMF Buds Pro 2 Smart Dial. Radial controls, customizable shortcuts and local speech dictation.
+
+<a href="https://github.com/Homis1de/FREQ."><img src="./marathon-vfx/freq.gif" width="100%" alt="FREQ — open repository" /></a>
+
+Music discovery, tracking and interactive personal libraries.
+
+<details>
+<summary><b>Additional experiments / project archive</b></summary>
+
+- **Action Roguelite** — DMC-inspired modular combat, planned roguelite and RPG mechanics.
+- **IdealIn** — college networking, teammate discovery and project collaboration.
+
+</details>
+
+### `04 / TELEMETRY`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,vite,nextjs,nodejs,express,mongodb,python,git,github,vscode&amp;theme=dark&amp;perline=11" alt="Development toolchain" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Homis1de&amp;show_icons=true&amp;hide_border=false&amp;border_color=415047&amp;bg_color=101411&amp;title_color=D6FF36&amp;icon_color=8096FF&amp;text_color=EDF1E7" alt="GitHub statistics" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Homis1de&amp;layout=compact&amp;hide_border=false&amp;border_color=415047&amp;bg_color=101411&amp;title_color=D6FF36&amp;text_color=EDF1E7" alt="Most used languages" />
 </p>
+<p align="center"><img width="100%" src="https://streak-stats.demolab.com?user=Homis1de&amp;background=101411&amp;border=415047&amp;stroke=415047&amp;ring=D6FF36&amp;fire=D6FF36&amp;currStreakLabel=D6FF36&amp;currStreakNum=EDF1E7&amp;sideNums=EDF1E7&amp;sideLabels=EDF1E7&amp;dates=9CA693" alt="GitHub streak statistics" /></p>
 
-## 03 / Active systems
+### `05 / SIGNAL TRACE`
 
-<img src="marathon-assets/03.png" width="100%" alt="03 / Active systems" />
+<p align="center"><img width="100%" src="https://raw.githubusercontent.com/Homis1de/Homis1de/output/github-contribution-grid-snake.gif" alt="Animated contribution snake" /></p>
 
-<a href="https://github.com/Homis1de/Cinder"><img src="marathon-assets/cinder.gif" width="100%" alt="Cinder — Windows companion for the CMF Buds Pro 2 Smart Dial. Open repository." /></a>
+<p align="center"><a href="https://github.com/Homis1de?tab=repositories"><b>ACCESS REPOSITORY ARCHIVE →</b></a></p>
 
-**Cinder** — a Windows companion for the CMF Buds Pro 2 Smart Dial, with radial controls, customizable shortcuts and local speech dictation.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>02 / ACTION ROGUELITE</strong><br/><br/>
-      A DMC-inspired action game with a modular combat foundation, planned roguelite mechanics and RPG systems.<br/><br/>
-      <code>GAME DEVELOPMENT</code><br/>
-      <sub>React / Vite / JavaScript</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>03 / IDEALIN</strong><br/><br/>
-      A college networking platform for finding teammates, discovering people and collaborating on projects and hackathons.<br/><br/>
-      <code>WEB APPLICATION</code><br/>
-      <sub>React / Node.js / MongoDB</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>04 / FREQ</strong><br/><br/>
-      A music discovery and tracking project exploring personal libraries, recommendations and interactive interfaces.<br/><br/>
-      <code>MUSIC / WEB APPLICATION</code>
-    </td>
-    <td width="50%" valign="top">
-      <strong>05 / EXPERIMENTAL DIVISION</strong><br/><br/>
-      Ideas, prototypes and whatever seems interesting enough to build next.<br/><br/>
-      <code>IDEA &gt; CODE &gt; EXPERIMENT</code>
-    </td>
-  </tr>
-</table>
-
-[**ACCESS REPOSITORY ARCHIVE →**](https://github.com/Homis1de?tab=repositories)
-
-## 04 / Telemetry
-
-<img src="marathon-assets/04.png" width="100%" alt="04 / Telemetry" />
-
-<p align="center">
-  <img width="48%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Homis1de&amp;show_icons=true&amp;hide_border=false&amp;border_color=323B32&amp;bg_color=141713&amp;title_color=D6FA39&amp;icon_color=8096FF&amp;text_color=EBEEE4&amp;rank_icon=github" />
-  <img width="48%" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Homis1de&amp;layout=compact&amp;hide_border=false&amp;border_color=323B32&amp;bg_color=141713&amp;title_color=D6FA39&amp;text_color=EBEEE4" />
-</p>
-<p align="center">
-  <img width="100%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=Homis1de&amp;background=141713&amp;border=323B32&amp;stroke=323B32&amp;ring=D6FA39&amp;fire=D6FA39&amp;currStreakLabel=D6FA39&amp;currStreakNum=EBEEE4&amp;sideNums=EBEEE4&amp;sideLabels=EBEEE4&amp;dates=9CA693" />
-</p>
-
-## 05 / Signal trace
-
-<img src="marathon-assets/05.png" width="100%" alt="05 / Signal trace" />
-
-<p align="center">
-  <img width="100%" alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Homis1de/Homis1de/output/github-contribution-grid-snake.gif" />
-</p>
-
-[**VIEW FULL CONTRIBUTION HISTORY →**](https://github.com/Homis1de)
-
-<p align="center">
-  <img src="marathon-assets/footer.png" width="100%" alt="End of transmission. Sometimes making something cool is reason enough." />
-</p>
+<p align="center"><img src="./marathon-vfx/end.gif" width="100%" alt="End of transmission — sometimes making something cool is reason enough." /></p>
