@@ -1,140 +1,102 @@
+<!-- HOMIS1DE / PERSONAL SYSTEMS DIVISION -->
+<p align="center">
+  <img src="marathon-assets/identity.gif" width="100%" alt="HOMIS1DE — I make things I find cool. Game development, web development and developer tools." />
+</p>
 
-<div align="center">
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Homis1de&amp;label=SIGNAL%20HITS&amp;color=3155EF&amp;style=flat-square" />
+  <img alt="Status: experimenting" src="https://img.shields.io/badge/STATUS-EXPERIMENTING-D6FA39?style=flat-square&amp;labelColor=141713" />
+  <a href="https://github.com/Homis1de?tab=repositories"><img alt="Repository archive" src="https://img.shields.io/badge/ARCHIVE-ACCESS-3155EF?style=flat-square&amp;labelColor=141713" /></a>
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,45:1E1B4B,100:7C3AED&height=220&section=header&text=HOMIS1DE&fontSize=60&fontColor=F8FAFC&fontAlignY=35&desc=I%20MAKE%20THINGS%20I%20FIND%20COOL&descAlignY=56&descSize=15&animation=fadeIn" />
+## 01 / Operator ID
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&lines=I+make+things+I+find+cool.;Sometimes+useful.+Sometimes+just+for+fun.;Game+Dev+%7C+Web+Dev+%7C+Developer+Tools.;Turning+ideas+into+working+projects." alt="Animated introduction" />
+<img src="marathon-assets/01.png" width="100%" alt="01 / Operator ID" />
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Homis1de&label=PROFILE%20VIEWS&color=7C3AED&style=flat-square" />
-&nbsp;
-<a href="https://github.com/Homis1de">
-<img src="https://img.shields.io/badge/GitHub-Homis1de-181717?style=flat-square&logo=github&logoColor=white" />
-</a>
-<img src="https://img.shields.io/badge/STATUS-EXPERIMENTING-A78BFA?style=flat-square" />
-
-</div>
-
----
-
-## `> whoami`
-
-```js
-const Homis1de = {
-  role: "B.Tech CSE student",
-  interests: ["Game Dev", "Web Dev", "Developer Tools"],
-  currentProjects: ["Smart Dial", "Action Roguelite", "IdealIn"],
-  philosophy: "I make things I find cool.",
-  workflow: ["Imagine", "Build", "Break", "Improve"]
-};
+```text
+DESIGNATION     HOMIS1DE
+CLASSIFICATION  B.TECH / COMPUTER SCIENCE & ENGINEERING
+INTERESTS       GAME DEV / WEB DEV / DEVELOPER TOOLS
+WORKFLOW        IMAGINE > BUILD > BREAK > IMPROVE
 ```
 
-> I like building things that interest me. Sometimes they solve a problem, sometimes they're experiments, and sometimes I just want to see if I can make an idea work.
+I make things I find cool. Sometimes useful, sometimes just for fun. I'm interested in building software, experimenting with interactive interfaces, and turning unusual ideas into working projects.
 
-## `> tech_stack`
+## 02 / Toolchain
 
-<div align="center">
+<img src="marathon-assets/02.png" width="100%" alt="02 / Toolchain" />
 
-<img src="https://skillicons.dev/icons?i=js,react,vite,nextjs,nodejs,express,mongodb,python,git,github,vscode&theme=dark" />
+| SYSTEM | TOOLSET |
+| :--- | :--- |
+| `A01 / FRONTEND` | JavaScript · React · Vite · Next.js |
+| `A02 / BACKEND` | Node.js · Express · MongoDB |
+| `A03 / UTILITIES` | Python · Git · GitHub · VS Code |
 
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,react,vite,nextjs,nodejs,express,mongodb,python,git,github,vscode&amp;theme=dark&amp;perline=11" alt="Development toolchain" />
+</p>
 
-## `> selected_projects`
+## 03 / Active systems
+
+<img src="marathon-assets/03.png" width="100%" alt="03 / Active systems" />
+
+<a href="https://github.com/Homis1de/Cinder"><img src="marathon-assets/cinder.gif" width="100%" alt="Cinder — Windows companion for the CMF Buds Pro 2 Smart Dial. Open repository." /></a>
+
+**Cinder** — a Windows companion for the CMF Buds Pro 2 Smart Dial, with radial controls, customizable shortcuts and local speech dictation.
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>🎮 Action Roguelite</h3>
-
-A DMC-inspired action game. Building a modular combat foundation, with roguelite mechanics and an RPG layer planned.
-
-<img src="https://img.shields.io/badge/GAME-DEV-7C3AED?style=flat-square" />
-
-<br/><br/>
-
-`React` `Vite` `JavaScript`
-
-</td>
-<td width="50%" valign="top">
-
-<h3>⚙️ Smart Dial</h3>
-
-A desktop utility aimed at making laptop controls and common actions faster and more convenient.
-
-<img src="https://img.shields.io/badge/DESKTOP-TOOL-7C3AED?style=flat-square" />
-
-<br/><br/>
-
-`Python` `Automation`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>🌐 IdealIn</h3>
-
-A college networking platform for discovering people, finding teammates, and collaborating on projects and hackathons.
-
-<img src="https://img.shields.io/badge/WEB-APP-7C3AED?style=flat-square" />
-
-<br/><br/>
-
-`React` `Node.js` `MongoDB`
-
-</td>
-<td width="50%" valign="top">
-
-<h3>🧪 Next Experiment</h3>
-
-Another idea that starts with "Wouldn't it be cool if..." and ends up becoming an actual project.
-
-<img src="https://img.shields.io/badge/IN-PROGRESS-A78BFA?style=flat-square" />
-
-<br/><br/>
-
-`IDEA` → `CODE` → `SOMETHING COOL`
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>02 / ACTION ROGUELITE</strong><br/><br/>
+      A DMC-inspired action game with a modular combat foundation, planned roguelite mechanics and RPG systems.<br/><br/>
+      <code>GAME DEVELOPMENT</code><br/>
+      <sub>React / Vite / JavaScript</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>03 / IDEALIN</strong><br/><br/>
+      A college networking platform for finding teammates, discovering people and collaborating on projects and hackathons.<br/><br/>
+      <code>WEB APPLICATION</code><br/>
+      <sub>React / Node.js / MongoDB</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>04 / FREQ</strong><br/><br/>
+      A music discovery and tracking project exploring personal libraries, recommendations and interactive interfaces.<br/><br/>
+      <code>MUSIC / WEB APPLICATION</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>05 / EXPERIMENTAL DIVISION</strong><br/><br/>
+      Ideas, prototypes and whatever seems interesting enough to build next.<br/><br/>
+      <code>IDEA &gt; CODE &gt; EXPERIMENT</code>
+    </td>
+  </tr>
 </table>
 
-## `> github_stats`
+[**ACCESS REPOSITORY ARCHIVE →**](https://github.com/Homis1de?tab=repositories)
 
-<div align="center">
+## 04 / Telemetry
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Homis1de&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=7C3AED&text_color=C9D1D9" />
+<img src="marathon-assets/04.png" width="100%" alt="04 / Telemetry" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Homis1de&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" />
+<p align="center">
+  <img width="48%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Homis1de&amp;show_icons=true&amp;hide_border=false&amp;border_color=323B32&amp;bg_color=141713&amp;title_color=D6FA39&amp;icon_color=8096FF&amp;text_color=EBEEE4&amp;rank_icon=github" />
+  <img width="48%" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Homis1de&amp;layout=compact&amp;hide_border=false&amp;border_color=323B32&amp;bg_color=141713&amp;title_color=D6FA39&amp;text_color=EBEEE4" />
+</p>
+<p align="center">
+  <img width="100%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=Homis1de&amp;background=141713&amp;border=323B32&amp;stroke=323B32&amp;ring=D6FA39&amp;fire=D6FA39&amp;currStreakLabel=D6FA39&amp;currStreakNum=EBEEE4&amp;sideNums=EBEEE4&amp;sideLabels=EBEEE4&amp;dates=9CA693" />
+</p>
 
-<br/><br/>
+## 05 / Signal trace
 
-<img height="165" src="https://streak-stats.demolab.com?user=Homis1de&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=7C3AED&currStreakLabel=A78BFA" />
+<img src="marathon-assets/05.png" width="100%" alt="05 / Signal trace" />
 
-</div>
+<p align="center">
+  <img width="100%" alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Homis1de/Homis1de/output/github-contribution-grid-snake.gif" />
+</p>
 
+[**VIEW FULL CONTRIBUTION HISTORY →**](https://github.com/Homis1de)
 
-## `> contribution_snake`
-
-<div align="center">
-  <img
-    width="100%"
-    alt="Animated GitHub contribution snake"
-    src="https://raw.githubusercontent.com/Homis1de/Homis1de/output/github-contribution-grid-snake.gif"
-  />
-</div>
-
-
----
-
-<div align="center">
-
-**I don't need every project to change the world.**
-
-*Sometimes making something cool is reason enough.*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,55:312E81,100:09090B&height=100&section=footer" />
-
-</div>
+<p align="center">
+  <img src="marathon-assets/footer.png" width="100%" alt="End of transmission. Sometimes making something cool is reason enough." />
+</p>
