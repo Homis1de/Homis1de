@@ -1,48 +1,29 @@
-<!-- HOMIS1DE / MARATHON-INSPIRED PROFILE V2 -->
-<p align="center"><img src="./identity.gif" width="100%" alt="HOMIS1DE — software, interfaces, experiments" /></p>
-
+<!-- HOMIS1DE / MINIMAL -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Homis1de&amp;label=SIGNAL%20HITS&amp;color=3359ff&amp;style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/badge/STATUS-EXPERIMENTING-D6FF36?style=flat-square&amp;labelColor=101411" alt="Status: experimenting" />
-  <a href="https://github.com/Homis1de?tab=repositories"><img src="https://img.shields.io/badge/ARCHIVE-ACCESS-3359FF?style=flat-square&amp;labelColor=101411" alt="Repository archive" /></a>
+  <img src="./minimal-header.gif" width="100%" alt="HOMIS1DE — Software / Interfaces / Experiments" />
 </p>
 
-### `01 / OPERATOR ID`
+**I make things I find cool.**
 
-**I make things I find cool.** B.Tech CSE student exploring game development, web apps, developer tools and experimental interfaces. Sometimes useful. Sometimes just for fun.
+B.Tech CSE student building software, exploring game development and experimenting with interactive interfaces.
 
-`IMAGINE > BUILD > BREAK > IMPROVE`
+### Selected work
 
-### `02 / TOOLCHAIN`
+| Project | Description |
+| :--- | :--- |
+| [**Cinder**](https://github.com/Homis1de/Cinder) | Windows companion for the CMF Buds Pro 2 Smart Dial. |
+| [**FREQ**](https://github.com/Homis1de/FREQ.) | Music discovery, tracking and personal libraries. |
 
-<p align="center"><img src="./toolchain.gif" width="100%" alt="Toolchain — JavaScript, React, Vite, Next.js, Node.js, Express, MongoDB, Python, Git, GitHub and VS Code" /></p>
+[All repositories ↗](https://github.com/Homis1de?tab=repositories)
 
-### `03 / ACTIVE SYSTEMS`
+### Toolchain
 
-<a href="https://github.com/Homis1de/Cinder"><img src="./cinder.gif" width="100%" alt="Cinder — open repository" /></a>
+`JavaScript` · `React` · `Vite` · `Next.js` · `Node.js` · `Express` · `MongoDB` · `Python` · `Git`
 
-**[Cinder](https://github.com/Homis1de/Cinder)** — Windows companion for the CMF Buds Pro 2 Smart Dial. Radial controls, customizable shortcuts and local speech dictation.
+### Activity
 
-<a href="https://github.com/Homis1de/FREQ."><img src="./freq.gif" width="100%" alt="FREQ — open repository" /></a>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Homis1de/Homis1de/output/github-contribution-grid-snake.gif" width="100%" alt="Animated contribution snake" />
+</p>
 
-**[FREQ](https://github.com/Homis1de/FREQ.)** — Music discovery, tracking and interactive personal libraries.
-
-<details>
-<summary><b>Additional experiments / project archive</b></summary>
-
-- **Action Roguelite** — DMC-inspired modular combat, planned roguelite and RPG mechanics.
-- **IdealIn** — college networking, teammate discovery and project collaboration.
-
-</details>
-
-### `04 / TELEMETRY`
-
-<p align="center"><img width="100%" src="https://streak-stats.demolab.com?user=Homis1de&amp;background=101411&amp;border=415047&amp;stroke=415047&amp;ring=D6FF36&amp;fire=D6FF36&amp;currStreakLabel=D6FF36&amp;currStreakNum=EDF1E7&amp;sideNums=EDF1E7&amp;sideLabels=EDF1E7&amp;dates=9CA693" alt="GitHub streak statistics" /></p>
-
-### `05 / SIGNAL TRACE`
-
-<p align="center"><img width="100%" src="https://raw.githubusercontent.com/Homis1de/Homis1de/output/github-contribution-grid-snake.gif" alt="Animated contribution snake" /></p>
-
-<p align="center"><a href="https://github.com/Homis1de?tab=repositories"><b>ACCESS REPOSITORY ARCHIVE →</b></a></p>
-
-<p align="center"><img src="./end.gif" width="100%" alt="End of transmission — sometimes making something cool is reason enough." /></p>
+<sub>IMAGINE / BUILD / BREAK / REFINE</sub>
